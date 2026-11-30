@@ -231,6 +231,8 @@ cascade:
     params: {topics: [society]}
   - target: {path: /writing/that-which-moves}
     params: {topics: [spirit]}
+  - target: {path: /writing/the-act-of-seeing-clearly}
+    params: {topics: [culture]}
   - target: {path: /writing/the-alien}
     params: {topics: [mind, culture]}
   - target: {path: /writing/the-apple-and-the-moon}
