@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:20:43+04:00",
+ "updated": "2026-12-06T05:38:04+04:00",
  "instruments": [
   {
    "id": "copper",
@@ -11,17 +11,16 @@
    "note": "COMEX front-month, converted from USD/lb",
    "decimals": 0,
    "monthly": false,
-   "value": 12514.5403,
+   "value": 12468.2432,
    "asof": "2026-12-04",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.11,
-   "chg_1w": 1.36,
-   "chg_1m": -11.46,
+   "chg_1d": -0.48,
+   "chg_1w": 0.98,
+   "chg_1m": -11.78,
    "spark": [
-    14346.5821,
     14436.9714,
     14679.4801,
     14725.777,
@@ -51,7 +50,7 @@
     12331.5569,
     12475.9592,
     12528.8705,
-    12514.5403
+    12468.2432
    ]
   },
   {
@@ -64,17 +63,16 @@
    "note": "COMEX front-month; conductor and overhead-line metal",
    "decimals": 0,
    "monthly": false,
-   "value": 2880.75,
+   "value": 2879.25,
    "asof": "2026-12-04",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.32,
-   "chg_1w": 3.4,
-   "chg_1m": -9.79,
+   "chg_1d": 0.27,
+   "chg_1w": 3.35,
+   "chg_1m": -9.83,
    "spark": [
-    3136.75,
     3110.0,
     3178.75,
     3187.0,
@@ -104,7 +102,7 @@
     2837.0,
     2862.5,
     2871.5,
-    2880.75
+    2879.25
    ]
   },
   {
@@ -239,17 +237,16 @@
    "note": "CME front-month, converted from USD/short ton",
    "decimals": 0,
    "monthly": false,
-   "value": 1629.2161,
+   "value": 1607.1699,
    "asof": "2026-12-04",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 1.03,
-   "chg_1w": 3.14,
-   "chg_1m": 5.35,
+   "chg_1d": -0.34,
+   "chg_1w": 1.74,
+   "chg_1m": 3.92,
    "spark": [
-    1481.5064,
     1530.0081,
     1527.8035,
     1534.4173,
@@ -279,7 +276,7 @@
     1588.4306,
     1592.8398,
     1612.6814,
-    1629.2161
+    1607.1699
    ]
   },
   {
@@ -381,7 +378,7 @@
    "monthly": false,
    "value": 91.63,
    "asof": "2026-12-04",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
@@ -389,7 +386,6 @@
    "chg_1w": 1.32,
    "chg_1m": -3.17,
    "spark": [
-    111.7,
     110.21,
     109.49,
     110.55,
@@ -404,7 +400,7 @@
     92.06,
     92.63,
     95.77,
-    95.84,
+    96.08,
     91.84,
     93.07,
     88.68,
@@ -432,17 +428,16 @@
    "note": "NYMEX front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 83.07,
+   "value": 83.15,
    "asof": "2026-12-04",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -1.53,
-   "chg_1w": 0.04,
-   "chg_1m": -5.65,
+   "chg_1d": -1.43,
+   "chg_1w": 0.13,
+   "chg_1m": -5.55,
    "spark": [
-    103.27,
     101.34,
     99.94,
     101.89,
@@ -472,7 +467,7 @@
     86.33,
     87.44,
     84.36,
-    83.07
+    83.15
    ]
   },
   {
@@ -485,21 +480,20 @@
    "note": "COMEX front-month",
    "decimals": 0,
    "monthly": false,
-   "value": 3820.1,
+   "value": 3783.3,
    "asof": "2026-12-04",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 1.63,
-   "chg_1w": 4.13,
-   "chg_1m": -6.19,
+   "chg_1d": 0.65,
+   "chg_1w": 3.13,
+   "chg_1m": -7.09,
    "spark": [
-    4007.8999,
     4026.3999,
     4076.7,
-    4064.2,
-    4033.5,
+    4064.1001,
+    4033.8999,
     3898.8999,
     3956.6001,
     3940.2,
@@ -525,7 +519,7 @@
     3632.0,
     3686.1001,
     3758.8,
-    3820.1
+    3783.3
    ]
   },
   {
@@ -758,7 +752,7 @@
    "spark": [
     62.02,
     61.81,
-    62.51,
+    62.5098,
     63.53,
     62.73,
     61.03,
@@ -902,17 +896,16 @@
    "note": "ICE DXY; the dirham is pegged to the dollar",
    "decimals": 2,
    "monthly": false,
-   "value": 104.9,
+   "value": 104.945,
    "asof": "2026-12-04",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.13,
-   "chg_1w": 0.82,
-   "chg_1m": 3.33,
+   "chg_1d": -0.09,
+   "chg_1w": 0.86,
+   "chg_1m": 3.38,
    "spark": [
-    101.752,
     102.03,
     102.365,
     102.155,
@@ -942,7 +935,7 @@
     104.731,
     104.827,
     105.041,
-    104.9
+    104.945
    ]
   }
  ]
