@@ -22,7 +22,3 @@ topics:
 | [Ethics](ethics.md) | [Aesthetics](aesthetics.md "MISSING PAGE") | [Vocab](vocab.md) | [KidsZone](kidszone.md)
 
 # Kids Zone
-
-## Links
-
-[Space - Reading for bedtime](http://www.esa.int/esaKIDSen/index.html)

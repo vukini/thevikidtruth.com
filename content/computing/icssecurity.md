@@ -52,7 +52,6 @@ Scada has evolved over the years.
 
 - [National Institute of Standards and Technology](http://csrc.nist.gov/) 
   [NIST-SP-800-82 (pdf)](/assets/nist-sp-800-82.pdf)
-- [Open Source Security Testing Methodology Manual (OSSTMM)](http://www.isecom.org/research/osstmm.html)
 - [OWASP](https://www.owasp.org/index.php/Main_Page)
 - [PTES](http://www.pentest-standard.org)
 
@@ -145,7 +144,7 @@ Corrolation of **Indicators of Compromise**
 
 ### Players in the Market
 
-- HP: [Arcsight](http://www8.hp.com/us/en/software-solutions/siem-security-information-event-management/index.html)
+- HP: Arcsight
 - FREE: [Alien Vault](https://www.alienvault.com/)
 - Famous: [SPLUNK](https://www.splunk.com/) - splunkbase
 

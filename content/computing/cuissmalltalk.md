@@ -149,8 +149,6 @@ Then in a Workspace, `c := Counter new. c increment; increment. c increment` pri
 
 - [Get Cuis](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev)
 - [https://github.com/Cuis-Smalltalk/Learning-Cuis](https://github.com/Cuis-Smalltalk/Learning-Cuis)
-- [https://github.com/Cuis-Smalltalk/Learning-Cuis/blob/master/LayoutTour.md](https://github.com/Cuis-Smalltalk/Learning-Cuis/blob/master/LayoutTour.md)
-- [The Cuis Book](https://cuis-smalltalk.github.io/TheCuisBook/index.html)
 - [The Cuis Book - Github](https://github.com/Cuis-Smalltalk/TheCuisBook)
 
 #### Videos

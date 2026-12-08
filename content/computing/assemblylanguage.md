@@ -116,12 +116,9 @@ The argument arrived in `edi`, the result leaves in `eax`. That is the System V 
 
 ## Links, Sources and Reading List
 
-- [x86Asm Tutorial form wisc.edu](http://www.hep.wisc.edu/~pinghc/x86AssmTutorial.htm)
 - [x86 Guide from Virginia.edu](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
 - [Asm7](http://ftp.icm.edu.pl/packages/linux-uk/alpha/alpha/asm7.html)
 - [ springer books pdf on Linux ASM](http://data.ceh.vn/Ebook/ebooks.shahed.biz/OS/LINUX/Springer-Verlag%20-%20Guide%20to%20Assembly%20Language%20Programming%20in%20Linux.pdf
-  )
-- [ spring books pdf on A Concise Guide to ASM](https://sovannarith.files.wordpress.com/2012/07/springer-guide-to-assembly-language-a-concise-introduction-2011.pdf
   )
 - [Links to Linux & i586+ Assembly Programming & Doc's](http://www.lxhp.in-berlin.de/lhplinks.html#lki)
 - [Excellent Free Tutorials to Learn Assembly - LinuxLinks](https://www.linuxlinks.com/excellent-free-tutorials-learn-assembly/)

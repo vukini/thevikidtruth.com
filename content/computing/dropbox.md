@@ -26,7 +26,6 @@ I have been using Dropbox for a while - Here are a few links that will help you 
 )
 [ Install Dropbox in the terminal / command line @ dropbox wiki](http://www.dropboxwiki.com/tips-and-tricks/install-dropbox-in-an-entirely-text-based-linux-environment
 )
-[dropbox @ buidcontext](http://buildcontext.com/blog/2012/dropbox-linux-ubuntu-ec2-linode-selective-sync)
 [ Install two or more Dropboxes Simultaneously on one Linux Box](http://askubuntu.com/questions/475419/how-to-link-and-use-two-or-more-dropbox-accounts-simultaneously
 )
 

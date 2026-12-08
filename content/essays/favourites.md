@@ -31,5 +31,4 @@ topics:
 
 **Music:** [Riff Ninja!](https://www.riffninja.com/members/) | [Songtree](http://songtr.ee) | [Swift](https://www.patreon.com/swiftlessons)
 
-**Finance:** [Frontier Technoloy](https://www.southbankresearch.com/frontier-tech-investor-publication/) |
-[Exponential investor](https://www.exponentialinvestor.com/)
+**Finance:** [Frontier Technoloy](https://www.southbankresearch.com/frontier-tech-investor-publication/)

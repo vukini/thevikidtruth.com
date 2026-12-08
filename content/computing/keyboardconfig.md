@@ -61,7 +61,6 @@ term you won't regret it.
 
 #### Reading List & Source
 
-- [Keyboard Switches by Gist](https://gist.github.com/Spoygg/3122226)
 - [Don't Swap Ctrl and Caps!](http://ergoemacs.org/emacs/swap_CapsLock_Ctrl.html)
 
 ### The plain idea

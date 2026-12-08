@@ -91,6 +91,5 @@ http://jwilson.coe.uga.edu/emt669/Student.Folders/Morris.Stephanie/EMT.669/Essay
 
 https://betterexplained.com/articles/measure-any-distance-with-the-pythagorean-theorem/
 
-http://www-history.mcs.st-and.ac.uk/~john/analysis/Lectures/L15.html
 
 http://www.shmoop.com/squares-square-roots/pythagorean-theorem.html

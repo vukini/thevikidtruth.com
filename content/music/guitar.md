@@ -32,4 +32,3 @@ topics:
 
 - [Unlock the Guitar and Learn Scales Fast](http://www.unlocktheguitar.net/learn-scales-fast.html)
 - [P4 tuning](http://p4tuning.blogspot.ae/2009/12/perfect-fourth-p4-tuning-e-d-g-c-f.html)
-- [P4 tuning - Playing in "Straight fourths"](http://synthetictruth.com/music/learning.html)

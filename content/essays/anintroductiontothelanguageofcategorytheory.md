@@ -55,7 +55,6 @@ Category theory has a fearsome reputation, and Roman's book is one of the gentle
 
 [A Complete Introduction PDF by the School of Computer Science.](http://www.cs.man.ac.uk/~hsimmons/zCATS.pdf)
 
-[A Gentle Introduction by Peter Smith.](http://www.logicmatters.net/resources/pdfs/GentleIntro.pdf)
 
 [What the Heck is Category Theory?](https://www.reddit.com/r/math/comments/5tcyoc/eli5_what_is_category_theory/)
 

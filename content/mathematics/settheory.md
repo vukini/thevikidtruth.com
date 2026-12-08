@@ -158,5 +158,4 @@ The truth revealed: you can build all of mathematics from an empty bag, provided
 - [Topic List @ Wikipedia](https://en.wikipedia.org/wiki/List_of_set_theory_topics)
 - [A Bunch of Set Theory and a Bit of Logic by Ronald Garcia](https://www.cl.cam.ac.uk/teaching/1011/L21/6%20-%20Sets.pdf)
 - [Metamath](http://us.metamath.org/index.html)
-- [Modus Ponens & Tollens](https://www.cs.ucsb.edu/~pconrad/cs40/lessons/logic/modusPonensModusTollens.html)
 - [Affirming the Consequent @ Wikipedia](https://en.m.wikipedia.org/wiki/Affirming_the_consequent)

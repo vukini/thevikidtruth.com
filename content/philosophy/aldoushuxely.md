@@ -97,4 +97,3 @@ The truth revealed: the most effective prison is the one you enjoy, and the firs
 - [Huxley @ Wikipedia](https://en.wikipedia.org/wiki/Aldous_Huxley)
 - [@ Huxley.net](https://www.huxley.net/)
 - [@ biography.com](http://www.biography.com/people/aldous-huxley-9348198#synopsis)
-- [@ Famous Authors](http://www.famousauthors.org/aldous-huxley)

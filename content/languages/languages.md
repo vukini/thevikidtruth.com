@@ -40,7 +40,6 @@ and light Net. The most import part of every journey is the language spoken,
 - [Basho & Friends Beginners Playlist](https://youtube.com/playlist?list=PL64rO-I3_yDV0dWBI9yZyc5maoixF5ktM)
 - [Borbot’s Favourite Songs](https://youtube.com/playlist?list=PL64rO-I3_yDVI4g4LA5eD1Jd6xGnS8coR)
 - [Spanish with Paul](https://www.spanishwithpaulmembers.com/)
-- [Lernu: a great site to get you started](http://en.lernu.net/)
 - [Esenco kaj Estonteco de Ideo de Lingvo internacia per D-ro L. L. Zamenhof](http://www.steloj.de/esperanto/esenco/index.html)
        Written by the Creator of Esperanto
 - [Vikipedio](https://eo.m.wikipedia.org)
@@ -53,7 +52,6 @@ and light Net. The most import part of every journey is the language spoken,
 - [Literaturo Esperanto](http://literaturo.esperanto.net/bk/bk90.html)
 - [UEA Facila](https://uea.facila.org/)
 - [Learn Esperanto](https://learn.esperanto.com/en/)
-- [mac keyboard esperanto](https://jakwings.github.io/mac-keyboard-Esperanto/)
 - [Bertilow](https://bertilow.com/index.html)
 - [30 Minute French Sing-Along Compilation for Beginners | BASHO & FRIENDS 4k Learning Songs for Kids](https://www.youtube.com/watch?v=ETTcskgCv0M)
 - [Alice Ayel](https://www.aliceayel.com/membership/welcome/)

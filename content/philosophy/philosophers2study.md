@@ -29,7 +29,7 @@ topics:
 
 The Primary Source here is,
 [philosphybasics](http://www.philosophybasics.com/historical_presocratic.html) by
-[Luke Mastin](http://m.lukemastin.com/meet.html). The Links below are really trying to pick the most memorable
+Luke Mastin. The Links below are really trying to pick the most memorable
 parts of each philosophers work to bring it to life in our imaginations & our memories.
 
 - [Thales of Miletos (c. 624 - 546 B.C.)](thalesofmiletos.md)

@@ -86,6 +86,3 @@ We’ve no less days to sing God’s praise
 Than when we’d first begun.
 ```
 
-## Sources
-
-- [Amazing Grace @metrolyrics.com](http://www.metrolyrics.com/amazing-grace-lyrics-gospel.html)

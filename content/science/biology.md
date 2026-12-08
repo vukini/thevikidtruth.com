@@ -128,6 +128,5 @@ The truth revealed: life runs on a four-letter code that we can now read, write 
 - [A Crack in Creation by Jennifer Doudna & Samuel Sternberg](acrackincreation.md) is a really wonderful
   book that will get you up to date on the engineering and technology at hand today.
 - [What you need to know about CRISPR, a TED talk by Ellen Jorgensen](https://www.ted.com/talks/ellen_jorgensen_what_you_need_to_know_about_crispr)
-- [the-horvath-clock](https://towardsdatascience.com/examining-the-horvath-clock-and-the-significance-of-biological-age-a5d64b73bc44)
 
 ## [Medicine](medicine.md)

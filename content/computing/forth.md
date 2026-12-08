@@ -133,7 +133,6 @@ That last point is Forth culture: the REPL is not a luxury, it is the method.
 
 - [Snapcraft:Install Forth](https://snapcraft.io/install/gforth/manjaro)
 - [gforth.org](https://gforth.org)
-- [gforth:Manual](https://gforth.org/manual/index.html#SEC_Contents)
 - [forth-standard](https://forth-standard.org)
 - [Complang:Tutorial](https://www.complang.tuwien.ac.at/forth/gforth/Docs-html/Tutorial.html)
 - [Forth Words](https://www.complang.tuwien.ac.at/forth/gforth/Docs-html/Words.html#Words)

@@ -129,10 +129,6 @@ Watch with `journalctl -k -f` or your nft/ulogd pipeline. Rate limits on SSH and
 - [Linux Security](linuxsecurity.md), [Computer Security](computersecurity.md), [Networking](networking.md).
 - [Online VPS](onlinevps.md), [SSH Login](sshlogin.md).
 
-- [ What is a firewall?](https://www.paloaltonetworks.com/documentation/glossary/what-is-a-firewall
-  )
-- [ Implement your own firewall in C](http://www.roman10.net/2011/07/23/a-linux-firewall-using-netfilter-part-1overview/
-  )
 
 ## Types of Firewalls
 

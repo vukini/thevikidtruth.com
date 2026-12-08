@@ -63,5 +63,4 @@ We must cast our minds back evolutionarily to the beginnings of thought itself.
 
 - [Philosophers to Study](philosophers2study.md)
    [Philosophy In Physics](philosophyinphysics.md)
-   [History of Philosophy @ utm.edu](https://www.utm.edu/staff/jfieser/class/110/110-outline-short.htm)
    [MIND, ENERGY, AND SPACETIME BLOG](https://astriede.wordpress.com/)

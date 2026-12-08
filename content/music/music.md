@@ -40,7 +40,6 @@ topics:
 #### Learning Sources / Courses
 
 - [Playiit](https://www.playiit.com/song-database/)
-- [Magnus Klausen](https://www.magnusklausen.com/sound-kits)
 - [Strong Songs Podcast](https://strongsongspodcast.com)
 - [TrueFire Guitar Courses and Lessons](https://truefire.com/)
 - [PlayGuitar.com](https://playguitar.com/courses/)
@@ -82,7 +81,6 @@ topics:
 
 #### Tutorials
 
-- [Simon Candy Finger Picking](https://www.guitar9.com/column/how-transform-fingerpicking-patterns-incredible-sounding-music)
 - [8 Ways to Visualize the Neck](https://www.zombieguitar.com/blog/8-different-ways-to-visualize-the-neck)
 - []()
 - []()

@@ -148,7 +148,6 @@ Install with `pip install numpy scikit-learn` in a virtual environment (`python 
 - [Python](python.md) --- [SciPy](scipy.md) --- [NumPy](numpy.md)
 - [ building-machine-learning-systems-in-python](http://www.twotoreal.com/u/wr/4/building-machine-learning-systems-in-python/
   )
-- [Metaoptimize](http://metaoptimize.com)
 - [Stack Exchange](http://stats.stackexchange.com)
 - [Two To Real](http://www.twotoreal.com)
 - [PacktPub](http://PacktPub.com)

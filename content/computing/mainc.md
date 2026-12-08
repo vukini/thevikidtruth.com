@@ -56,8 +56,7 @@ topics:
 #endif
 ```
 
-[predefined macros to detect Operating systems](http://nadeausoftware.com/articles/2012/01/c_c_tip_how_use_compiler_predefined_macros_detect_operating_system
-Compiler)
+predefined macros to detect Operating systems
 
 - Use the SVR4 macros to distinguish between Solaris and SunOS.
 - [AIX (Advanced Interactive eXecutive)](https://en.wikipedia.org/wiki/IBM_AIX) is a series of proprietary

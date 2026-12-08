@@ -55,7 +55,6 @@ Software comes and goes, and a few entries here have aged out, so treat the list
 ##### Admin Tools
 
 - [htop](htop.md "MISSING PAGE") a great alternative to **top**
-- [EternalTCP Shell](https://mistertea.github.io/EternalTCP/)
 
 ##### Animation Tools
 

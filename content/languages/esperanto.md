@@ -129,7 +129,6 @@ Lessons first, then my own scripts, then reading from easy to hard.
 - [La Sankta Biblio website](http://terry.on-rev.com/LaSanktaBiblio.html)
 - [Literaturo Esperanto](http://literaturo.esperanto.net/bk/bk90.html)
 - [UEA Facila](https://uea.facila.org/)
-- [Mac keyboard for Esperanto](https://jakwings.github.io/mac-keyboard-Esperanto/)
 - [Bertilow](https://bertilow.com/index.html)
 - [Bildvortaro](https://www.nettecs.ch/EO/)
 - [Text-to-speech](https://ttsmp3.com/text-to-speech/US%20Spanish/)

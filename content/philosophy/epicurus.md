@@ -40,7 +40,6 @@ topics:
    6. Pleasure through moderation
    7. Widsom and the virtues
 ```
- [@ utm](https://www.utm.edu/staff/jfieser/class/110/110-outline-short.htm)
 
 ## The plain idea
 

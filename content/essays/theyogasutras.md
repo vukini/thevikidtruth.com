@@ -147,4 +147,3 @@ The first chapter. The Samadhi-pada.
 
 [https://www.sanskrit-trikashaivism.com/en/patanjali-yoga-sutras/629](https://www.sanskrit-trikashaivism.com/en/patanjali-yoga-sutras/629)
 [https://sanskritdocuments.org/doc_yoga/yogasuutra.html](https://sanskritdocuments.org/doc_yoga/yogasuutra.html)
-[https://swamij.com/yoga-sutras-list.htm](https://swamij.com/yoga-sutras-list.htm)

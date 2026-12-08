@@ -43,12 +43,6 @@ really fascinated me and I decided that I must try out this technology for my se
 
 So far, I have got my Oculus Rift and installed Unity on my Windows 10 system. May the fun begin!
 
-## Tutorials
-
-- [2D Games for Non-Programmers](https://unity3d.com/learn/tutorials/topics/2d-game-creation/2d-games-non-programmers?utm_campaign=engine_global_nurture_Nurture%20beginners%20PE&utm_content=02-nurture-beginner-tutorial)
-- [to Unity from a 2D perspective](https://unity3d.com/learn/tutorials/topics/2d-game-creation/introduction-unity-2d-perspective?playlist=17093&utm_campaign=engine_global_nurture_Nurture%20beginners%20PE&utm_content=04-nurture-beginner-tutorial&utm_medium=email&utm_source=Eloqua
-  Introduction)
-
 ### The plain idea
 
 [Unity](https://unity.com/) is a **game engine**: a complete toolkit for building games and other interactive 3D (and 2D) experiences, physics, graphics, sound, input and a visual scene editor, all in one place, so you are not writing a renderer from scratch. You arrange objects in a scene, attach behaviour to them as **C# scripts**, and press play. It is one of the most widely used engines in the world, behind a huge share of mobile games and much VR/AR work.

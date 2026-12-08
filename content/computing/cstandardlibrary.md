@@ -167,7 +167,6 @@ Compared with PicoLisp, which provides its own I/O, strings and bignums, C's lib
 
 ###### External Links
 
-- [n843.pdf](http://std.dkuug.dk/JTC1/SC22/WG14/www/docs/n843.pdf)
 - [The C Library Reference Guide by Eric Huss](https://eecs.wsu.edu/~aofallon/cpts122/CLibraryReferenceGuide.pdf)
 - [ISO/IEC Committee Draft — April 12, 2011](http://www.open-std.org/JTC1/SC22/WG14/www/docs/n1570.pdf)
 - [IEC/ISO JTC1/SC22/WG14 - C main page](http://www.open-std.org/JTC1/SC22/WG14/)

@@ -118,5 +118,4 @@ Most organisations need scanning continuously, a pentest around big changes, and
 
 The are a few things you want to start pentesting:
 
-- [VMware](http://www.vmware.com/products/workstation/)
-  [Metasploitable2](http://sourceforge.net/projects/metasploitable/files/Metasploitable2/)
+- [Metasploitable2](http://sourceforge.net/projects/metasploitable/files/Metasploitable2/)

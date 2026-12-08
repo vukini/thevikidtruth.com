@@ -46,4 +46,4 @@ To get there, to the radical conclusion, the author takes on a grand tour of Phi
   assumptions of Western philosophy and especially of the 18th-century Enlightenment.
   It emphasizes the importance of power relationships, personalization and discourse in
   the "construction" of truth and world views
-  [What is Post Modernism by Eva T.H. Brann](http://www.hcs.harvard.edu/hrp/issues/1992/Brann.pdf)
+  What is Post Modernism by Eva T.H. Brann

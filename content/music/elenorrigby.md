@@ -121,7 +121,6 @@ Toda la gente sola
 ## External Links
 
 - [ultimate guitar pro](https://plus.ultimate-guitar.com/t/the_beatles/eleanor_rigby_tab_online.html#1c8010)
-- [ulitmate guitar normal](https://tabs.ultimate-guitar.com/p/paul_mccartney/eleanor_rigby_crd.htm)
 - [Beatle Digitally Remastered on YouTube](https://www.youtube.com/watch?v=twFbweJfUUo)
 - [Alan Robinson](https://www.youtube.com/watch?v=I_8VokCTX4c&list=RDI_8VokCTX4c)
 - [Josh Turner](https://www.youtube.com/watch?v=x8hUIyJyTgY)

@@ -30,7 +30,6 @@ draft: false
 - [The Case Against Cell Cultures](https://viroliegy.com/2021/09/05/the-case-against-cell-cultures/) |
   [Creating the “SARS-COV-2” Genome](https://viroliegy.com/2021/09/06/creating-the-sars-cov-2-genome/) |
   [Purification/Isolation – ViroLIEgy](https://viroliegy.com/category/purification-isolation/)
-- [Greg Porter No.77](https://www.gregorychristianporter.com/all-posts/xzsa7mhxbwtnm9ahfej6r326c5fhrr)
 - [The Primer Fields Articles](http://www.rexresearch.com/lapoint/lapoint.htm)
 
 #### Watch
@@ -44,7 +43,7 @@ draft: false
 - [How to be better at almost everything - Pat Flynn](https://www.youtube.com/watch?v=2hLxAdOra24&t=4634s)
 - [TMT Terrain/Virus Debate #1 Featuring Drs Robert O. Young & Dick Flemming](https://youtu.be/605XjAqCPzw)
 - [How To Eat More Fat With Healthy Keto High Fat Foods (Increase Fat))](https://youtube.com/watch?v=isfY9JQVmOs&feature=share)
-- [The Primer Fields](https://setiathome.berkeley.edu/forum_thread.php?id=75565) | [Part 1](https://www.brighteon.com/1ad11451-687e-49e9-a1c3-e24026ed7097)
+- [The Primer Fields](https://setiathome.berkeley.edu/forum_thread.php?id=75565)
 
 #### Sites of Interest
 

@@ -100,7 +100,6 @@ Viewing a Collection Class.
 - [Pharo Cloud](https://www.pharocloud.com/)
 - [Pharo Association](https://association.pharo.org/)
 - [Pharo Documentation](http://pharo.org/documentation)
-- [Pharo Books](http://files.pharo.org/books/)
 - [Pharo Mooc](http://files.pharo.org/mooc/)
 - [Pharo Cheatsheet PDF](http://files.pharo.org/media/pharoCheatSheet.pdf)
 - [Pharo Tech Talks @ YouTube](https://www.youtube.com/playlist?list=PL4actYd6bfnx8l8cqYWhdNB6gJgRvk5sH)

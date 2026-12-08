@@ -85,7 +85,7 @@ Split time  60/40 between Black and White Box scenarios
 
 ## Sources
 
-[Security Assured Blog](http://securityassured.wordpress.com)
+Security Assured Blog
 
 ### The plain idea
 

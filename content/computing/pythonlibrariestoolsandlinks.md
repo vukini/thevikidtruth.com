@@ -48,7 +48,6 @@ The truth revealed: fluency in Python is really fluency in its libraries, knowin
 ## Libraries, Tools & Links
 
 - [SciPy](scipy.md) | [numPy](numpy.md) | [iPython](ipython.md)
-- [PyMC](https://pymc-devs.github.io/pymc/)
 - [easygui](https://pypi.org/project/easygui/)
 - [ Welcome to the Little Pythoner! — Little Pythoner 0.1 documentation](https://little-pythoner.readthedocs.io/en/latest/)
 - [Your first Python program - Dive Into Python 3](https://diveintopython3.net/your-first-python-program.html)

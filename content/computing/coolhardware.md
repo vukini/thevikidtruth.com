@@ -131,6 +131,5 @@ The radio gear at the top of this page is not nostalgia. A cheap **RTL-SDR** don
 
 ## Radio Stuff
 
-- [MFJ-886B FREQUENCY COUNTER, .3 MHZ TO 2.8 GHZ, 110/220VAC](http://www.mfjenterprises.com/Product.php?productid=MFJ-886B)
 - Kaltman Creations HF4060 RF Spectrum Analyzer.
 - Alfa AWUS051NH 500mW High Gain 802.11a/b/g/n high power Wireless USB

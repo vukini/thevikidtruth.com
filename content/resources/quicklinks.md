@@ -19,9 +19,8 @@ draft: false
 [buymeacoffee](https://www.buymeacoffee.com/thevikidtruth)
 
 [Dreams](dreams.md) |  [Study](study.md)  | [Reading List](readinglist.md)  | [Fastmail.com](https://www.fastmail.com)  | [Keep](https://keep.google.com/#home)  |
- [Substack](https://thevikidtruth.substack.com)  |   [SubscribeStar](https://www.subscribestar.com)  | [Site Downloader](https://site-dwloader.herokuapp.com)  |
+ [Substack](https://thevikidtruth.substack.com)  |   [SubscribeStar](https://www.subscribestar.com)  |
   [ScribeHow](https://scribehow.com/start-recording) | [Todoist.com](https://todoist.com/)  | [Locals](https://locals.com/auth/login) |
- [yt1s](https://yt1s.com/en23)
 
 [iTalki](https://www.italki.com) | [Google Translate](https://translate.google.com/) |
 
@@ -54,7 +53,7 @@ draft: false
  [Daniel Seriff](https://www.danielseriff.com/library) |
 [fingerstylepro](https://www.fingerstylepro.com/login) |  [Gamable](https://www.frankgambaleguitarschool.com) | [FretforDays](https://fretsfordays.com/courses) |
 [Hotmart](https://sso.hotmart.com/login?service=https://purchase.hotmart.com/purchase&renew=true) |
- [Claus Levin](https://www.guitarmastery.net/courses/)  | [Curious Guitarist](https://www.curiousguitarist.com/about-5) |
+ [Claus Levin](https://www.guitarmastery.net/courses/)  |
  [GoodGuitarist](https://courses.goodguitarist.com) |
 [Guitar Gate](http://guitargate.com) | [GuitarZero2Hero](https://members.guitarzero2hero.com/users/sign_in)  |
 [Guitar Master Class](https://www.guitarmasterclass.net) |  [Guitar Jamz](http://www.guitarjamz.com) |
@@ -68,14 +67,14 @@ draft: false
  [PlayGuitar.com](https://playguitar.com/courses/) |  [PlayMoreSongs](https://access.playmoresongs.com/courses/) |
  [Pickup Music](https://app.pickupmusic.com/login) |
 [PlayalongPal](https://www.playalongpal.com/dashboard/) |
- [Riff Ninja](https://www.riffninja.com/members/) | [ry-naylor](https://shop.rynaylorguitar.com/products/home) |
+ [Riff Ninja](https://www.riffninja.com/members/)
 [Lick Library](https://www.licklibrary.com/learn) | [LickNRiff](https://www.licknriff.com/fearless/) |
 [Next Level Guitar](http://www.nextlevelguitar.com) |
 [practice less, play more](https://www.playmoresongs.com) |  [PracticeGuitarNow](https://practiceguitarnow.com/myaccount.html)  |  [Playiit](https://www.playiit.com) |
  [RodrigoFerrarezi](https://hotmart.com/en/club/rodrigoferrarezi) | [Roy Ziv](https://www.royzivmusic.com/) |  [RudyAyoub](https://rudyayoub.teachable.com)  |
 [SoundGuitarLessons](https://www.soundguitarlessons.com/library) | [Simon Candy](https://acousticguitarlessonsonline.net) |
 [Texas Blues Alley](https://texasbluesalley.com) |  [Tim Pierce](https://www.timpierce.com) |
-[TrueFire](https://truefire.com/) | [TotalGuitarMastery](https://www.totalguitarmastery.com) |
+[TrueFire](https://truefire.com/) |
 [Weiss Galactic Guitar](https://weissguitar.com/login/) |
 [Zombie Guitar](https://www.zombieguitar.com/) |
 
@@ -96,15 +95,14 @@ draft: false
 
 [Science Direct](https://www.sciencedirect.com) | [arxiv](https://arxiv.org)
 [hybridcalisthenics](https://www.hybridcalisthenics.com/programs) | [Learn-to-Dance](https://www.learntodance.com/products-you-own/)
-| [Biohacking Course](https://sacrill.com/brain-biohacking-how-to-become-smarter-and-improve-your-memory/course)
 
 [Web Development](webdevelopment.md) | [MDN](https://developer.mozilla.org/en-US/) | [xahlee-js](http://xahlee.info/js/javascript_basics.html)
 | [DeepLizard](https://deeplizard.com/course/ddcpailzrd) | [DT-Manpages](https://distro.tube/man-org/index.html)
  [A Smarter Way JS](http://www.asmarterwaytolearn.com/js/index-of-exercises.html) |
- [Jupyter_Local](http://localhost:8888/tree) | [Manning](https://www.manning.com/dashboard) |
+ [Manning](https://www.manning.com/dashboard) |
  [Oreilly](https://learning.oreilly.com) | [Learnjsthehardway](https://learnjsthehardway.com/client/#/) |
  [programming-motherfucker](http://programming-motherfucker.com/) | [i-prog](https://www.i-programmer.info/) |
- [frontendmasters](https://frontendmasters.com) | [Cuis](https://cuis-smalltalk.github.io/TheCuisBook/) |
+ [frontendmasters](https://frontendmasters.com) |
 [Hashnode](https://hashnode.com) | [Distro.tube](https://distro.tube/index.html) |
 [C Programming Examples](https://www.programmingsimplified.com) | [MeteorU](https://university.meteor.com) | [Exercism](https://exercism.org) |
 [StudioWeb](https://school.studioweb.com/store/course/complete_web_developer) | [Manning](https://manning.com) |

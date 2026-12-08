@@ -38,7 +38,6 @@ topics:
   [Baby Can I Hold You - Tracy Chapman](babycaniholdyou.md)
   [On the Wings of Love by Jeffery Osborne](onthewingsoflove.md "MISSING PAGE")
   [Amazing Grace](amazinggrace.md)
-  [Icaros](http://ayahuasca-wasi.com/Icaros.pdf)
   [Watching the Wheels - John Lennon](https://tabs.ultimate-guitar.com/j/john_lennon/watching_the_wheels_ver2_crd.htm)
   [Try - Mandey Harvey](https://tabs.ultimate-guitar.com/m/mandy_harvey/try_ukulele_crd.htm)
   [Perfect - Ed Sheeran](perfectedsheeran.md)

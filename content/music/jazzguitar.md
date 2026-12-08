@@ -23,4 +23,3 @@ topics:
 
 # Jazz Guitar
 
-- [What are Drop 2 Chords?](http://mattwarnockguitar.com/drop-2#what)

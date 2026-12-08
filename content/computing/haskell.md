@@ -136,10 +136,6 @@ GHC2021 (a bundle of widely used extensions) is a sensible default for new code.
 ## Getting Started
 
 1. [Haskell Kata](haskellkata.md)
-1. [Fpcomplete Get Started](https://www.fpcomplete.com/haskell/get-started/windows/)
-1. [Fpcomplete How to Play](https://www.fpcomplete.com/haskell/tutorial/stack-play/)
-1. [Fpcomplete Stack Building](https://www.fpcomplete.com/haskell/tutorial/stack-build/)
-1. [Fpcomplete - Learn](https://www.fpcomplete.com/haskell/learn/)
 1. [Haskell Stack Docs](https://docs.haskellstack.org/en/stable/README/)
 1. [GHCUp](https://www.haskell.org/ghcup/)
 1. [Learn You a Haskell](http://learnyouahaskell.com/chapters)

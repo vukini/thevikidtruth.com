@@ -144,6 +144,5 @@ including, **Integrity, Availability, Authenticity, Encryption  & Authority of D
 - [eforensicsmag](https://eforensicsmag.com/)
 - [OpenVPN Presentation - User Space](https://openvpn.net/papers/BLUG-talk/index.html)
 - [OpenVPN Home](https://openvpn.net/)
-- [Fluxion](https://github.com/deltaxflux/fluxion)
 - [Securitytube](http://www.securitytube.net/)
 - [Pico CFT Security Training](https://www.picoctf.org)

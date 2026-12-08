@@ -26,7 +26,7 @@ topics:
 
 ## Sources
 
-- [http://www.panflutejedi.com/academypage.html](http://www.panflutejedi.com/academypage.html) Panflute Jedi
+- Panflute Jedi
 - [http://www.philtulga.com/Panpipes.html](http://www.philtulga.com/Panpipes.html) Phil Tulga's Page on Pan flutes
 - [http://1panflute.com/blog/how-to-play-pan-flute/](http://1panflute.com/blog/how-to-play-pan-flute/) 1panflute
 - [http://panflute.net/pan/movies-flash/](http://panflute.net/pan/movies-flash/) panflute.net
