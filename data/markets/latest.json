@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:43:21+04:00",
+ "updated": "2026-12-10T08:22:57+04:00",
  "instruments": [
   {
    "id": "copper",
@@ -11,15 +11,15 @@
    "note": "COMEX front-month, converted from USD/lb",
    "decimals": 0,
    "monthly": false,
-   "value": 12302.8965,
+   "value": 12397.6953,
    "asof": "2026-12-10",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -1.93,
-   "chg_1w": -1.8,
-   "chg_1m": -11.0,
+   "chg_1d": -1.18,
+   "chg_1w": -1.05,
+   "chg_1m": -10.31,
    "spark": [
     14503.1095,
     14290.3635,
@@ -51,7 +51,7 @@
     12294.0779,
     12303.9985,
     12545.4045,
-    12302.8965
+    12397.6953
    ]
   },
   {
@@ -64,15 +64,15 @@
    "note": "COMEX front-month; conductor and overhead-line metal",
    "decimals": 0,
    "monthly": false,
-   "value": 2808.5,
+   "value": 2775.0,
    "asof": "2026-12-10",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.05,
-   "chg_1w": -2.19,
-   "chg_1m": -9.8,
+   "chg_1d": -1.25,
+   "chg_1w": -3.36,
+   "chg_1m": -10.88,
    "spark": [
     3182.0,
     3167.5,
@@ -104,7 +104,7 @@
     2779.0,
     2797.5,
     2810.0,
-    2808.5
+    2775.0
    ]
   },
   {
@@ -118,7 +118,7 @@
    "decimals": 0,
    "monthly": false,
    "value": 4193.5,
-   "asof": "2026-12-08",
+   "asof": "2026-12-09",
    "quote": "close",
    "status": "ok",
    "error": null,
@@ -128,7 +128,7 @@
    "chg_1m": 0.0,
    "spark": [
     3943.5,
-    3943.5,
+    4193.5,
     4193.5,
     4193.5,
     4193.5,
@@ -292,17 +292,16 @@
    "note": "Shanghai rebar futures, as quoted by Trading Economics",
    "decimals": 0,
    "monthly": false,
-   "value": 2993.0,
-   "asof": "2026-12-09",
+   "value": 2983.0,
+   "asof": "2026-12-10",
    "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.1,
-   "chg_1w": -0.76,
-   "chg_1m": -1.45,
+   "chg_1d": -0.33,
+   "chg_1w": -1.52,
+   "chg_1m": -2.04,
    "spark": [
-    3051.0,
     3035.0,
     3017.0,
     2996.0,
@@ -331,7 +330,8 @@
     3010.0,
     3000.0,
     2996.0,
-    2993.0
+    2993.0,
+    2983.0
    ]
   },
   {
@@ -379,15 +379,15 @@
    "note": "ICE front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 87.43,
+   "value": 87.7,
    "asof": "2026-12-10",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.79,
-   "chg_1w": -3.02,
-   "chg_1m": -5.03,
+   "chg_1d": -0.49,
+   "chg_1w": -2.72,
+   "chg_1m": -4.74,
    "spark": [
     111.47,
     113.43,
@@ -400,7 +400,7 @@
     92.06,
     92.63,
     95.77,
-    96.08,
+    95.84,
     91.84,
     93.07,
     88.68,
@@ -419,7 +419,7 @@
     89.44,
     90.72,
     88.13,
-    87.43
+    87.7
    ]
   },
   {
@@ -432,15 +432,15 @@
    "note": "NYMEX front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 81.61,
+   "value": 81.87,
    "asof": "2026-12-10",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.9,
-   "chg_1w": -3.26,
-   "chg_1m": -5.59,
+   "chg_1d": -0.58,
+   "chg_1w": -2.95,
+   "chg_1m": -5.29,
    "spark": [
     102.83,
     104.12,
@@ -472,7 +472,7 @@
     81.23,
     82.28,
     82.35,
-    81.61
+    81.87
    ]
   },
   {
@@ -485,17 +485,17 @@
    "note": "COMEX front-month",
    "decimals": 0,
    "monthly": false,
-   "value": 3815.1,
+   "value": 3808.0,
    "asof": "2026-12-10",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -1.13,
-   "chg_1w": 1.5,
-   "chg_1m": -5.58,
+   "chg_1d": -1.32,
+   "chg_1w": 1.31,
+   "chg_1m": -5.75,
    "spark": [
-    4033.8999,
+    4033.5,
     3898.8999,
     3956.6001,
     3940.2,
@@ -525,7 +525,7 @@
     3805.7,
     3783.6001,
     3858.8,
-    3815.1
+    3808.0
    ]
   },
   {
@@ -902,15 +902,15 @@
    "note": "ICE DXY; the dirham is pegged to the dollar",
    "decimals": 2,
    "monthly": false,
-   "value": 104.659,
+   "value": 104.642,
    "asof": "2026-12-10",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.08,
-   "chg_1w": -0.36,
-   "chg_1m": 2.37,
+   "chg_1d": 0.06,
+   "chg_1w": -0.38,
+   "chg_1m": 2.35,
    "spark": [
     101.854,
     101.964,
@@ -942,7 +942,7 @@
     104.689,
     104.741,
     104.578,
-    104.659
+    104.642
    ]
   }
  ]
