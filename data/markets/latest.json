@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:23:57+04:00",
+ "updated": "2026-12-13T05:41:56+04:00",
  "instruments": [
   {
    "id": "copper",
@@ -11,17 +11,16 @@
    "note": "COMEX front-month, converted from USD/lb",
    "decimals": 0,
    "monthly": false,
-   "value": 12101.1736,
+   "value": 12046.058,
    "asof": "2026-12-11",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.28,
-   "chg_1w": -2.94,
-   "chg_1m": -12.4,
+   "chg_1d": -0.74,
+   "chg_1w": -3.39,
+   "chg_1m": -12.8,
    "spark": [
-    14290.3635,
     14423.7435,
     14138.2451,
     14133.8351,
@@ -51,7 +50,7 @@
     12303.9985,
     12545.4045,
     12135.345,
-    12101.1736
+    12046.058
    ]
   },
   {
@@ -64,17 +63,16 @@
    "note": "COMEX front-month; conductor and overhead-line metal",
    "decimals": 0,
    "monthly": false,
-   "value": 2820.0,
+   "value": 2791.0,
    "asof": "2026-12-11",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 1.18,
-   "chg_1w": -2.06,
-   "chg_1m": -11.2,
+   "chg_1d": 0.14,
+   "chg_1w": -3.07,
+   "chg_1m": -12.12,
    "spark": [
-    3167.5,
     3198.25,
     3169.75,
     3193.25,
@@ -104,7 +102,7 @@
     2797.5,
     2810.0,
     2787.0,
-    2820.0
+    2791.0
    ]
   },
   {
@@ -239,17 +237,16 @@
    "note": "CME front-month, converted from USD/short ton",
    "decimals": 0,
    "monthly": false,
-   "value": 1606.0676,
+   "value": 1600.556,
    "asof": "2026-12-11",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.41,
-   "chg_1w": -0.07,
-   "chg_1m": 2.03,
+   "chg_1d": 0.07,
+   "chg_1w": -0.41,
+   "chg_1m": 1.68,
    "spark": [
-    1541.0312,
     1549.8497,
     1581.8167,
     1546.5428,
@@ -279,7 +276,7 @@
     1609.3745,
     1602.7606,
     1599.4537,
-    1606.0676
+    1600.556
    ]
   },
   {
@@ -379,17 +376,16 @@
    "note": "ICE front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 82.74,
+   "value": 83.04,
    "asof": "2026-12-11",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -7.65,
-   "chg_1w": -9.7,
-   "chg_1m": -10.68,
+   "chg_1d": -7.31,
+   "chg_1w": -9.37,
+   "chg_1m": -10.35,
    "spark": [
-    113.43,
     104.23,
     104.42,
     94.63,
@@ -399,7 +395,7 @@
     92.06,
     92.63,
     95.77,
-    96.08,
+    95.84,
     91.84,
     93.07,
     88.68,
@@ -419,7 +415,7 @@
     90.72,
     88.13,
     89.59,
-    82.74
+    83.04
    ]
   },
   {
@@ -432,17 +428,16 @@
    "note": "NYMEX front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 76.95,
+   "value": 77.2,
    "asof": "2026-12-11",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -5.43,
-   "chg_1w": -7.46,
-   "chg_1m": -10.96,
+   "chg_1d": -5.12,
+   "chg_1w": -7.16,
+   "chg_1m": -10.67,
    "spark": [
-    104.12,
     96.26,
     96.76,
     88.04,
@@ -472,7 +467,7 @@
     82.28,
     82.35,
     81.37,
-    76.95
+    77.2
    ]
   },
   {
@@ -485,17 +480,16 @@
    "note": "COMEX front-month",
    "decimals": 0,
    "monthly": false,
-   "value": 3753.4,
+   "value": 3743.7,
    "asof": "2026-12-11",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 1.3,
-   "chg_1w": -0.79,
-   "chg_1m": -6.03,
+   "chg_1d": 1.03,
+   "chg_1w": -1.05,
+   "chg_1m": -6.27,
    "spark": [
-    3898.8999,
     3956.6001,
     3940.2,
     4072.2,
@@ -525,7 +519,7 @@
     3783.6001,
     3858.8,
     3705.3999,
-    3753.4
+    3743.7
    ]
   },
   {
@@ -904,7 +898,7 @@
    "monthly": false,
    "value": 105.493,
    "asof": "2026-12-11",
-   "quote": "live",
+   "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
@@ -912,7 +906,6 @@
    "chg_1w": 0.52,
    "chg_1m": 2.51,
    "spark": [
-    101.964,
     101.783,
     101.885,
     101.518,
