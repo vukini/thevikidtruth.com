@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:44:16+04:00",
+ "updated": "2026-12-14T08:21:42+04:00",
  "instruments": [
   {
    "id": "copper",
@@ -11,15 +11,15 @@
    "note": "COMEX front-month, converted from USD/lb",
    "decimals": 0,
    "monthly": false,
-   "value": 12048.2626,
+   "value": 11977.7147,
    "asof": "2026-12-14",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.02,
-   "chg_1w": -2.0,
-   "chg_1m": -10.27,
+   "chg_1d": -0.57,
+   "chg_1w": -2.57,
+   "chg_1m": -10.8,
    "spark": [
     14423.7435,
     14138.2451,
@@ -51,7 +51,7 @@
     12545.4045,
     12135.345,
     12046.0585,
-    12048.2626
+    11977.7147
    ]
   },
   {
@@ -64,15 +64,15 @@
    "note": "COMEX front-month; conductor and overhead-line metal",
    "decimals": 0,
    "monthly": false,
-   "value": 2791.75,
+   "value": 2775.0,
    "asof": "2026-12-14",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.03,
-   "chg_1w": 0.46,
-   "chg_1m": -10.52,
+   "chg_1d": -0.57,
+   "chg_1w": -0.14,
+   "chg_1m": -11.06,
    "spark": [
     3198.25,
     3169.75,
@@ -104,7 +104,7 @@
     2810.0,
     2787.0,
     2791.0,
-    2791.75
+    2775.0
    ]
   },
   {
@@ -378,15 +378,15 @@
    "note": "ICE front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 83.55,
+   "value": 83.84,
    "asof": "2026-12-14",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.61,
-   "chg_1w": -6.59,
-   "chg_1m": -13.04,
+   "chg_1d": 0.96,
+   "chg_1w": -6.26,
+   "chg_1m": -12.52,
    "spark": [
     104.23,
     104.42,
@@ -397,7 +397,7 @@
     92.06,
     92.63,
     95.77,
-    96.08,
+    95.84,
     91.84,
     93.07,
     88.68,
@@ -418,7 +418,7 @@
     88.13,
     89.59,
     83.04,
-    83.55
+    83.84
    ]
   },
   {
@@ -431,15 +431,15 @@
    "note": "NYMEX front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 77.63,
+   "value": 77.89,
    "asof": "2026-12-14",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.56,
-   "chg_1w": -4.43,
-   "chg_1m": -12.34,
+   "chg_1d": 0.89,
+   "chg_1w": -4.11,
+   "chg_1m": -12.05,
    "spark": [
     96.26,
     96.76,
@@ -471,7 +471,7 @@
     82.35,
     81.37,
     77.2,
-    77.63
+    77.89
    ]
   },
   {
@@ -484,15 +484,15 @@
    "note": "COMEX front-month",
    "decimals": 0,
    "monthly": false,
-   "value": 3743.8,
+   "value": 3724.8,
    "asof": "2026-12-14",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.0,
-   "chg_1w": -1.63,
-   "chg_1m": -3.67,
+   "chg_1d": -0.5,
+   "chg_1w": -2.13,
+   "chg_1m": -4.16,
    "spark": [
     3956.6001,
     3940.2,
@@ -524,7 +524,7 @@
     3858.8,
     3705.3999,
     3743.7,
-    3743.8
+    3724.8
    ]
   },
   {
@@ -901,15 +901,15 @@
    "note": "ICE DXY; the dirham is pegged to the dollar",
    "decimals": 2,
    "monthly": false,
-   "value": 105.525,
+   "value": 105.501,
    "asof": "2026-12-14",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.03,
-   "chg_1w": 0.8,
-   "chg_1m": 2.04,
+   "chg_1d": 0.01,
+   "chg_1w": 0.78,
+   "chg_1m": 2.02,
    "spark": [
     101.783,
     101.885,
@@ -941,7 +941,7 @@
     104.578,
     105.675,
     105.493,
-    105.525
+    105.501
    ]
   }
  ]
