@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:37:12+04:00",
+ "updated": "2026-12-19T08:24:27+04:00",
  "instruments": [
   {
    "id": "copper",
@@ -118,7 +118,7 @@
    "decimals": 0,
    "monthly": false,
    "value": 4193.5,
-   "asof": "2026-12-17",
+   "asof": "2026-12-18",
    "quote": "close",
    "status": "ok",
    "error": null,
@@ -394,7 +394,7 @@
     92.06,
     92.63,
     95.77,
-    96.08,
+    95.84,
     91.84,
     93.07,
     88.68,
@@ -798,17 +798,16 @@
    "note": "Daily constant-maturity yield",
    "decimals": 2,
    "monthly": false,
-   "value": 4.71,
-   "asof": "2026-12-16",
+   "value": 4.81,
+   "asof": "2026-12-17",
    "quote": "close",
-   "status": "fetch-failed",
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "status": "ok",
+   "error": null,
    "chg_unit": "bp",
-   "chg_1d": 4.0,
-   "chg_1w": -7.0,
-   "chg_1m": -12.0,
+   "chg_1d": 10.0,
+   "chg_1w": 3.0,
+   "chg_1m": 1.0,
    "spark": [
-    4.61,
     4.58,
     4.46,
     4.51,
@@ -837,7 +836,8 @@
     4.74,
     4.72,
     4.67,
-    4.71
+    4.71,
+    4.81
    ]
   },
   {
@@ -850,17 +850,16 @@
    "note": "Daily constant-maturity yield",
    "decimals": 2,
    "monthly": false,
-   "value": 4.9,
-   "asof": "2026-12-16",
+   "value": 4.99,
+   "asof": "2026-12-17",
    "quote": "close",
-   "status": "fetch-failed",
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "status": "ok",
+   "error": null,
    "chg_unit": "bp",
-   "chg_1d": 6.0,
-   "chg_1w": -2.0,
-   "chg_1m": -22.0,
+   "chg_1d": 9.0,
+   "chg_1w": 6.0,
+   "chg_1m": -11.0,
    "spark": [
-    4.95,
     4.9,
     4.84,
     4.86,
@@ -889,7 +888,8 @@
     4.88,
     4.86,
     4.84,
-    4.9
+    4.9,
+    4.99
    ]
   },
   {
