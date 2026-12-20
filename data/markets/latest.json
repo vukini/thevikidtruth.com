@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:37:04+04:00",
+ "updated": "2026-12-20T08:16:46+04:00",
  "instruments": [
   {
    "id": "copper",
@@ -390,7 +390,7 @@
     92.06,
     92.63,
     95.77,
-    96.08,
+    95.84,
     91.84,
     93.07,
     88.68,
@@ -847,8 +847,8 @@
    "value": 4.99,
    "asof": "2026-12-17",
    "quote": "close",
-   "status": "fetch-failed",
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "status": "ok",
+   "error": null,
    "chg_unit": "bp",
    "chg_1d": 9.0,
    "chg_1w": 6.0,
