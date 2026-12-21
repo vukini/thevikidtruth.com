@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<link rel="canonical" href="https://thevikidtruth.com/">
+<meta name="robots" content="noindex">
+<script>
+// Old wiki URLs looked like /wiki/?PageName. Send ?Spanish to the Spanish start page; anything else goes home.
+(function () {
+  var q = decodeURIComponent(location.search.replace(/^\?/, "")).toLowerCase();
+  location.replace(q === "spanish" ? "/languages/spanish/" : "/");
+})();
+</script>
+<meta http-equiv="refresh" content="0; url=/">
+</head>
+<body><p>This page has moved. <a href="/languages/spanish/">Spanish: Start Here</a> · <a href="/">Home</a></p></body>
+</html>
