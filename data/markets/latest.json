@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:37:35+04:00",
+ "updated": "2026-12-23T08:17:00+04:00",
  "instruments": [
   {
    "id": "copper",
@@ -11,15 +11,15 @@
    "note": "COMEX front-month, converted from USD/lb",
    "decimals": 0,
    "monthly": false,
-   "value": 12083.5366,
+   "value": 12004.1702,
    "asof": "2026-12-23",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.0,
-   "chg_1w": 2.7,
-   "chg_1m": -2.33,
+   "chg_1d": -0.66,
+   "chg_1w": 2.02,
+   "chg_1m": -2.98,
    "spark": [
     13814.1649,
     13653.2275,
@@ -51,7 +51,7 @@
     12015.1929,
     12122.1172,
     12083.5365,
-    12083.5366
+    12004.1702
    ]
   },
   {
@@ -118,7 +118,7 @@
    "decimals": 0,
    "monthly": false,
    "value": 4193.5,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "quote": "close",
    "status": "ok",
    "error": null,
@@ -292,17 +292,16 @@
    "note": "Shanghai rebar futures, as quoted by Trading Economics",
    "decimals": 0,
    "monthly": false,
-   "value": 2929.0,
-   "asof": "2026-12-22",
+   "value": 2940.0,
+   "asof": "2026-12-23",
    "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.79,
-   "chg_1w": -0.27,
-   "chg_1m": -2.27,
+   "chg_1d": 0.38,
+   "chg_1w": 0.44,
+   "chg_1m": -2.39,
    "spark": [
-    3038.0,
     3030.0,
     3031.0,
     2977.0,
@@ -331,7 +330,8 @@
     2927.0,
     2915.0,
     2906.0,
-    2929.0
+    2929.0,
+    2940.0
    ]
   },
   {
@@ -379,19 +379,19 @@
    "note": "ICE front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 91.05,
+   "value": 90.7,
    "asof": "2026-12-23",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.51,
-   "chg_1w": 7.26,
-   "chg_1m": 4.99,
+   "chg_1d": -0.9,
+   "chg_1w": 6.84,
+   "chg_1m": 4.59,
    "spark": [
     92.63,
     95.77,
-    96.08,
+    95.84,
     91.84,
     93.07,
     88.68,
@@ -419,7 +419,7 @@
     87.8,
     88.73,
     91.52,
-    91.05
+    90.7
    ]
   },
   {
@@ -432,15 +432,15 @@
    "note": "NYMEX front-month",
    "decimals": 2,
    "monthly": false,
-   "value": 84.14,
+   "value": 83.87,
    "asof": "2026-12-23",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.45,
-   "chg_1w": 6.89,
-   "chg_1m": 4.85,
+   "chg_1d": -0.77,
+   "chg_1w": 6.54,
+   "chg_1m": 4.51,
    "spark": [
     86.42,
     88.7,
@@ -472,7 +472,7 @@
     80.69,
     81.81,
     84.52,
-    84.14
+    83.87
    ]
   },
   {
@@ -485,15 +485,15 @@
    "note": "COMEX front-month",
    "decimals": 0,
    "monthly": false,
-   "value": 3614.5,
+   "value": 3610.1,
    "asof": "2026-12-23",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.04,
-   "chg_1w": -1.69,
-   "chg_1m": -0.55,
+   "chg_1d": -0.16,
+   "chg_1w": -1.81,
+   "chg_1m": -0.67,
    "spark": [
     3994.3,
     3881.7,
@@ -525,7 +525,7 @@
     3677.8999,
     3634.6001,
     3615.8,
-    3614.5
+    3610.1
    ]
   },
   {
@@ -538,15 +538,15 @@
    "note": "",
    "decimals": 0,
    "monthly": false,
-   "value": 7318.07,
+   "value": 7315.8799,
    "asof": "2026-12-22",
    "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": -0.41,
-   "chg_1w": 6.15,
-   "chg_1m": 5.78,
+   "chg_1d": -0.45,
+   "chg_1w": 6.12,
+   "chg_1m": 5.74,
    "spark": [
     7522.27,
     7617.8398,
@@ -576,8 +576,8 @@
     6969.8999,
     7198.04,
     7302.8398,
-    7348.54,
-    7318.07
+    7349.16,
+    7315.8799
    ]
   },
   {
@@ -902,15 +902,15 @@
    "note": "ICE DXY; the dirham is pegged to the dollar",
    "decimals": 2,
    "monthly": false,
-   "value": 106.159,
+   "value": 106.251,
    "asof": "2026-12-23",
    "quote": "live",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
-   "chg_1d": 0.03,
-   "chg_1w": -0.4,
-   "chg_1m": 1.75,
+   "chg_1d": 0.11,
+   "chg_1w": -0.31,
+   "chg_1m": 1.84,
    "spark": [
     102.91,
     103.174,
@@ -942,7 +942,7 @@
     106.441,
     106.161,
     106.129,
-    106.159
+    106.251
    ]
   }
  ]
