@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:37:40+04:00",
+ "updated": "2026-12-25T08:17:26+04:00",
  "instruments": [
   {
    "id": "copper",
@@ -116,7 +116,7 @@
    "decimals": 0,
    "monthly": false,
    "value": 4193.5,
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "quote": "close",
    "status": "ok",
    "error": null,
@@ -289,17 +289,16 @@
    "note": "Shanghai rebar futures, as quoted by Trading Economics",
    "decimals": 0,
    "monthly": false,
-   "value": 2936.0,
-   "asof": "2026-12-24",
+   "value": 2933.0,
+   "asof": "2026-12-25",
    "quote": "close",
    "status": "ok",
    "error": null,
    "chg_unit": "%",
    "chg_1d": -0.1,
-   "chg_1w": 0.31,
-   "chg_1m": -3.36,
+   "chg_1w": 0.62,
+   "chg_1m": -3.93,
    "spark": [
-    3031.0,
     2977.0,
     2962.0,
     2985.0,
@@ -328,7 +327,8 @@
     2906.0,
     2929.0,
     2939.0,
-    2936.0
+    2936.0,
+    2933.0
    ]
   },
   {
@@ -934,7 +934,7 @@
     106.161,
     106.129,
     106.334,
-    106.064,
+    106.06,
     106.064
    ]
   }
